@@ -104,8 +104,6 @@ After updating, restart ComfyUI and reload the browser tab to load the new inter
 
 ✅ The gallery now stays **exactly** at the same position as long as you don’t scroll, and it no longer duplicates content when you move around the workflow.
 
-![Gallery in version 1.5.0](assets/062107.png)
-
 </details>
 
 ---
